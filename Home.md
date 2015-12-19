@@ -16,11 +16,13 @@ Plataforma: Java JDK
 ## **Requerimientos**
 
 **Hardware**
+
 Procesador a partir de Pentium IV o superior
 Memoria RAM mínima de 256 Mb.
 Espacio en disco mínimo de 30 Gb.
 
 **Software**
+
 Sistema operativo a partir de Windows 7
 
 ## **Interfaz**
