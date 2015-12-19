@@ -5,6 +5,7 @@ Este proyecto consiste en construir un producto que automatice la GESTION DE REQ
 Cuenta con múltiples opciones para las cuales permiten reflejar los requerimientos en un documento de forma ordenada; a su vez posee una interfaz amigable y de uso intuitivo.
 
 Modelo de Navegacion
+
 ![Modelo de Navegación](http://i65.tinypic.com/dpea06.jpg)
 
 **Caracteristicas**
@@ -21,6 +22,7 @@ Software
 Sistema operativo a partir de Windows 7
 
 **Interfaz**
+
 Pantalla de Inicio
 
 ![Pantalla de Inicio](http://i68.tinypic.com/wl7vvl.jpg)
